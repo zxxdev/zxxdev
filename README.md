@@ -15,7 +15,7 @@ I've spent years on the operations side: running infrastructure, supporting user
 Most recently changed first. More about each one on [zxxdev.github.io](https://zxxdev.github.io/projects/).
 
 <!-- projects:start -->
-- **[wow335-font-fov](https://github.com/zxxdev/wow335-font-fov)**: Sharp vector text and a wider camera for WoW 3.3.5a \(build 12340\) in one d3d9.dll. Based on wow-font-d3d9 by mightsleep. *Latest release: v0.3.0-fov.1.*
+- **[wow335-font-fov](https://github.com/zxxdev/wow335-font-fov)**: Sharp vector text and a wider camera for WoW 3.3.5a \(build 12340\) in one d3d9.dll. Based on wow-font-d3d9 by mightsleep. *Latest release: v0.4.0-fov.1.*
 - **[zxxdev.github.io](https://zxxdev.github.io)**: Personal site and project portfolio, built with Astro and deployed to GitHub Pages.
 - **[roadmap-badges](https://zxxdev.github.io)**: GitHub Action that computes a project's progress from a feature catalog and its test results, and publishes badges, a progress map and its history.
 - **[winops-audit](https://zxxdev.github.io)**: Read-only audits for Windows administrators, as a PowerShell 7 module: inventory, certificates, folder permissions and Active Directory. Returns objects, changes nothing.
