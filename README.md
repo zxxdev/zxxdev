@@ -15,9 +15,9 @@ I've spent years on the operations side: running infrastructure, supporting user
 Most recently changed first. More about each one on [zxxdev.github.io](https://zxxdev.github.io/projects/).
 
 <!-- projects:start -->
+- **[DispelGlow](https://github.com/zxxdev/DispelGlow)**: World of Warcraft 3.3.5a \(Wrath of the Lich King\) addon: enemy Magic buffs glow on your target and focus frames when your character can purge or dispel them. *Latest release: v1.1.0.*
+- **[RetailArenaCountdown](https://github.com/zxxdev/RetailArenaCountdown)**: World of Warcraft 3.3.5a \(Wrath of the Lich King\) addon: the modern arena countdown, with big numbers, sounds and your faction's crest when the gates open. Works without Gladdy. *Latest release: v1.1.0.*
 - **[roadmap-badges](https://zxxdev.github.io)**: GitHub Action that computes a project's progress from a feature catalog and its test results, and publishes badges, a progress map and its history. *Latest release: v1.0.0.*
-- **[RetailArenaCountdown](https://github.com/zxxdev/RetailArenaCountdown)**: World of Warcraft 3.3.5a \(Wrath of the Lich King\) addon: the modern arena countdown, with big numbers, sounds and your faction's crest when the gates open. Works without Gladdy. *Latest release: v1.0.0.*
-- **[DispelGlow](https://github.com/zxxdev/DispelGlow)**: World of Warcraft 3.3.5a \(Wrath of the Lich King\) addon: enemy Magic buffs glow on your target and focus frames when your character can purge or dispel them. *Latest release: v1.0.0.*
 - **[zxxdev.github.io](https://zxxdev.github.io)**: Personal site and project portfolio, built with Astro and deployed to GitHub Pages.
 - **[wow335-font-fov](https://github.com/zxxdev/wow335-font-fov)**: Sharp vector text and a wider camera for WoW 3.3.5a \(build 12340\) in one d3d9.dll. Based on wow-font-d3d9 by mightsleep. *Latest release: v0.4.0-fov.1.*
 - **[winops-audit](https://zxxdev.github.io)**: Read-only audits for Windows administrators, as a PowerShell 7 module: inventory, certificates, folder permissions and Active Directory. Returns objects, changes nothing.
