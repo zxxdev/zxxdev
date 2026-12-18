@@ -15,6 +15,8 @@ I've spent years on the operations side: running infrastructure, supporting user
 Most recently changed first. More about each one on [zxxdev.github.io](https://zxxdev.github.io/projects/).
 
 <!-- projects:start -->
+- **[ansible-baseline](https://github.com/zxxdev/ansible-baseline)**: An Ansible collection to take Debian, Ubuntu and Rocky Linux servers to a known, hardened state, with every control proved by a test. Early stage.
+- **[cloud-blueprints](https://github.com/zxxdev/cloud-blueprints)**: Azure infrastructure designs as Terraform code, checked on every change without any cloud account.
 - **[winops-audit](https://zxxdev.github.io)**: Read-only audits for Windows administrators, as a PowerShell 7 module: inventory, certificates, folder permissions and Active Directory. Returns objects, changes nothing.
 - **[zxxdev.github.io](https://zxxdev.github.io)**: Personal site and project portfolio, built with Astro and deployed to GitHub Pages.
 - **[wow335-font-fov](https://github.com/zxxdev/wow335-font-fov)**: Sharp vector text and a wider camera for WoW 3.3.5a \(build 12340\) in one d3d9.dll. Based on wow-font-d3d9 by mightsleep. *Latest release: v0.5.0-fov.1.*
