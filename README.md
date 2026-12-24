@@ -17,6 +17,7 @@ I've spent years on the operations side: running infrastructure, supporting user
 Most recently changed first. More about each one on [zxxdev.github.io](https://zxxdev.github.io/projects/).
 
 <!-- projects:start -->
+- **[RetailArenaCountdown](https://github.com/zxxdev/RetailArenaCountdown)**: World of Warcraft 3.3.5a \(Wrath of the Lich King\) addon: the modern arena countdown, with big numbers, sounds and your faction's crest when the gates open. Works without Gladdy. *Latest release: v1.2.0.*
 - **[DispelGlow](https://github.com/zxxdev/DispelGlow)**: World of Warcraft 3.3.5a \(Wrath of the Lich King\) addon: enemy Magic buffs glow on your target and focus frames when your character can purge or dispel them. *Latest release: v1.1.0.*
 - **[wow335-font-fov](https://github.com/zxxdev/wow335-font-fov)**: Sharp vector text and a wider camera for WoW 3.3.5a \(build 12340\) in one d3d9.dll. Based on wow-font-d3d9 by mightsleep. *Latest release: v0.5.0-fov.1.*
 - **[QueueCountdown](https://github.com/zxxdev/QueueCountdown)**: Countdown bars on the battleground, arena and dungeon invitations, and no one-click Leave Queue. Addon for the WoW 3.3.5a \(WotLK\) client. *Latest release: v1.0.0.*
@@ -25,7 +26,6 @@ Most recently changed first. More about each one on [zxxdev.github.io](https://z
 - **[cloud-blueprints](https://github.com/zxxdev/cloud-blueprints)**: Azure infrastructure designs as Terraform code, checked on every change without any cloud account.
 - **[ansible-baseline](https://github.com/zxxdev/ansible-baseline)**: An Ansible collection to take Debian, Ubuntu and Rocky Linux servers to a known, hardened state, with every control proved by a test. Early stage.
 - **[winops-audit](https://zxxdev.github.io)**: Read-only audits for Windows administrators, as a PowerShell 7 module: inventory, certificates, folder permissions and Active Directory. Returns objects, changes nothing.
-- **[RetailArenaCountdown](https://github.com/zxxdev/RetailArenaCountdown)**: World of Warcraft 3.3.5a \(Wrath of the Lich King\) addon: the modern arena countdown, with big numbers, sounds and your faction's crest when the gates open. Works without Gladdy. *Latest release: v1.2.0.*
 - **[TrailMate](https://github.com/zxxdev/TrailMate)**: Leveling coach addon for World of Warcraft: Forever: quest guides, its own arrow and map marks, class quests, talents, dungeons and an optional AI companion chat. Beta. *Latest release: v0.5.3-beta.*
 <!-- projects:end -->
 
